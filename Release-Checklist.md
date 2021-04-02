@@ -7,12 +7,11 @@ Is there a release issue in GitHub Issues? If not, make one.
     * https://staging.newrelic.com/accounts/10080233/applications (staging)
     * https://rpm.newrelic.com/accounts/2280439 or https://rpm.eu.newrelic.com/accounts/1948205 (eu)
 * Make sure the examples/server/main.go example program runs, checking to make sure the data appears in the New Relic UI.
-* Confirm that `go test -bench=. ./...` - benchmarks do not show regressions. Put benchmark results in the release GitHub issue.
 * Update README.md and http://docs.newrelic.com to reflect any changes in this release.
 
 ## 3. Final Release PR ##
 * Changelog
-    * Add a new section header to the top of [CHANGELOG.md](https://github.com/newrelic/go-agent/blob/master/CHANGELOG.md)
+    * Add a new section header to the top of [CHANGELOG.md](https://github.com/newrelic/opentelemetry-exporter-go/blob/master/CHANGELOG.md)
     * Go over these release notes with your Product Manager and have them make changes/corrections to the PR.
 * Change the number in exporter.go:
     * Example `version          = "0.1.0"`
@@ -28,15 +27,15 @@ Is there a release issue in GitHub Issues? If not, make one.
     * Example: `git push --tags`
 
 ## 6. GitHub Release ##
-* Add the release notes to the GitHub release. Go to [Releases > Draft a new release](https://github.com/newrelic/go-agent/releases/new), put in the release notes, and mark it with the tag for the release.
+* Add the release notes to the GitHub release. Go to [Releases > Draft a new release](https://github.com/newrelic/opentelemetry-exporter-go/releases/new), put in the release notes, and mark it with the tag for the release.
 
 ## 7. Cleanup ##
 * Check to make sure any documentation changes associated with the PRs are released to the public.
 * Close all public PRs that have just been released.
 
-## 8. Brag ##
-* Announce the release in #go-agent and @opentelemetry slack rooms to accrue all the emojis.
-* Communicate bug fixes and new features to the customers who have requested them. Go through support tickets, GitHub Issues, etc. and let people know to try the new agent to fix their troubles. Make sure your Product Manager does this too, they may have had requests you don't know about.
+## 8. Announce ##
+* Announce the release in #go-agent and #opentelemetry slack rooms to accrue all the emojis.
+* Communicate bug fixes and new features to the customers who have requested them. Go through support tickets, GitHub Issues, etc. and let people know to try the new exporter to fix their troubles. Make sure your Product Manager does this too, they may have had requests you don't know about.
 
 ## 9. Monitor Use ##
 * TODO: figure out the best way to monitor usage.
